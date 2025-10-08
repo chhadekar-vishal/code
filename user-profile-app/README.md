@@ -8,7 +8,7 @@ Structure:
 - styles.css - basic styles
 
 Instructions:
-Run the following commands in PowerShell (Windows):
+Run the following commands in PowerShell (Windows), also can be run on CMD
 
 # initialize repo
 # git init
